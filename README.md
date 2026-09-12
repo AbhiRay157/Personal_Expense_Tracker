@@ -55,37 +55,4 @@ Deploy the application to a cloud provider like AWS and render. frontend has dep
 
 Set up Continuous Integration and Continuous Deployment (CI/CD) pipelines for automated builds and deployments.
 
-Run Locally
-Clone the project
 
-  git clone https://github.com/ashfaq9/Personal-Expense-Tracker
-Go to the project directory
-
-  cd Expense-Tracker-App
-Go to the frontend directory and Install dependencies
-
-  cd frontend
-  npm install
-Go to the backend directory and Install dependencies
-
-  cd backend
-  npm install
-Start the frontend server
-
-  npm start
-Start the backend server
-
-  npm run dev
-Environment Variables
-To run this project, you will need to add the following environment variables to your .env file in backend folder
-
-MONGO_URL : Your MongoDB Connection String
-
-PORT: PORT number
-
-Tech Stack
-Client: React, Redux, react-bootstrap, Material Icons, tsparticles
-
-Server: Node, Express
-
-Database: MongoDB
